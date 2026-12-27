@@ -9,7 +9,9 @@
 ---
 
 ## 👋 ABOUT ME
-Full-stack developer building production web applications, microservices backends, edge-native cloud apps, and native Windows/desktop utilities. Experienced with TypeScript/React ecosystems, high-performance Node.js backends (Fastify, Hono, Moleculer), Rust/Tauri desktop apps, and Cloudflare edge infrastructure. Proactive, detail-oriented, and continuously exploring new technologies to deliver fast, reliable, and well-crafted products.
+I build learning platforms and real-time dashboards with TypeScript, React, and Node.js. I also use Three.js for interactive maps and 360° tours, and Cloudflare Workers for edge applications.
+
+On Windows and Linux, I build desktop tools in Rust. My recent work includes live audio visualization, system media controls, and widgets that track usage of AI coding tools.
 
 ---
 
@@ -18,8 +20,11 @@ Full-stack developer building production web applications, microservices backend
 #### Languages
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-#### Frontend, UI & Desktop
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF)
+#### Frontend & UI
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+
+#### Desktop
+![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF) ![egui](https://img.shields.io/badge/egui-292929?style=for-the-badge) ![Slint](https://img.shields.io/badge/Slint-5A32FA?style=for-the-badge) ![WebView2](https://img.shields.io/badge/WebView2-0078D4?style=for-the-badge)
 
 #### Backend, ORM & Realtime
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![Hono](https://img.shields.io/badge/hono-%23E36002.svg?style=for-the-badge&logo=hono&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
@@ -44,8 +49,10 @@ Full-stack developer building production web applications, microservices backend
   `Astro SSG` · `Tailwind CSS` · `Cloudflare Pages`
 
 ### 🚀 Public Projects (GitHub)
-- **[Ailan](https://github.com/nvtin1104/ailan)** — Living notch / Dynamic Island utility for Windows 10/11 (music controller, focus timer, to-do list, system status).
-  `Native Rust` · `Windows API`
+- **[TomoWidget](https://github.com/nvtin1104/tomowidget)** — Customizable widgets for Windows and Linux. Set timers, seek through music on a live waveform, and track token usage in Claude Code, Codex, and Antigravity.
+  `Rust` · `egui` · `Windows API` · `MPRIS`
+- **[ytmr](https://github.com/nvtin1104/ytmr)** — YouTube Music client for Windows with background playback, a floating mini player, customizable layouts, and a 10-band equalizer.
+  `Rust` · `Slint` · `WebView2` · `Tokio`
 - **[Gamexamxi](https://github.com/nvtin1104/gamexamxi)** — Monorepo interactive web project.
   `TypeScript` · `Turborepo` · `pnpm`
 - **[Vietnam Province API](https://github.com/nvtin1104/vietnam-province)** — Open-source RESTful API and dataset for Vietnamese administrative divisions (provinces, districts, wards).
